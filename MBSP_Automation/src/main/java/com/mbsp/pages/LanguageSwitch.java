@@ -32,7 +32,7 @@ public class LanguageSwitch {
 	public static String ENLan="xpath:=//div[text()='English']";
 
     public static void languageSwitch() {
-    	WebController.waitForElementTovisible(language_drp, 3);
+
 		WebController.validateElementExistence(language_drp, "Language Switch");
 		WebController.wait(1);	
 			try {
@@ -49,14 +49,12 @@ public class LanguageSwitch {
 			if(languageEN_Selected.contains("Homepage")) {
 				Report.reportEvent("Site language should be changed to Deutsch", "Site language is changed to Deutsch", "pass", false);
 			}else Report.reportEvent("Site language should be changed to Deutsch", "Site language is not changed to Deutsch", "fail", true);
-			WebController.wait(5);
-			//WebController.validateElementExistence(UrlDE_Selected, "Einkauf");
-			WebController.webClick(UrlDE_Selected, "Einkauf");
+			WebController.webClick(UrlDE_Selected, WebController.getElementText(UrlDE_Selected));
 			String currentURLDE = WebController.Getcurrenturl();
-			System.out.println(currentURLDE);
 			if(currentURLDE.contains("einkauf")) {
 				Report.reportEvent("Site URL should be changed to Deutsch", "Site URL is: "+currentURLDE +" changed to Deutsch", "pass", false);
 			}else Report.reportEvent("Site URL should be changed to Deutsch", "Site URL is: "+currentURLDE +" not changed to Deutsch", "fail", true);
+			WebController.wait(3);
 			String pageTitleDE=WebController.getPageTitle();
 			System.out.println(pageTitleDE);
 			if(pageTitleDE.contains("Einkauf")) {
@@ -72,12 +70,12 @@ public class LanguageSwitch {
 				Report.reportEvent("Site language should be changed from Deutsch to English", "Site language is changed to English", "pass", false);
 			}else Report.reportEvent("Site language should be changed Deutsch to English", "Site language is not changed to English", "fail", true);
 			WebController.wait(2);
-			WebController.webClick(UrlEN_Selected, "Procurement");
+			WebController.webClick(UrlEN_Selected, WebController.getElementText(UrlEN_Selected));
 			String currentURLEN = WebController.Getcurrenturl();
 			if(currentURLEN.contains("procurement")) {
 				Report.reportEvent("Site URL should be changed from Deutsch to English", "Site URL is: "+currentURLEN +" changed to English", "pass", false);
 			}else Report.reportEvent("Site URL should be changed to Deutsch", "Site URL is: "+currentURLEN+"  not changed to English", "fail", true);
-			String pageTitleEN=WebController.getPageTitle();
+			WebController.wait(2);			String pageTitleEN=WebController.getPageTitle();
 			if(pageTitleEN.contains("Procurement")) {
 				Report.reportEvent("Site page title should be changed from Deutsch to English", "Site page title is: "+ pageTitleEN+" changed to English", "pass", false);
 			}else Report.reportEvent("Site page title should be changed to Deutsch", "Site page title is: "+ pageTitleEN+" not changed to English", "fail", true);

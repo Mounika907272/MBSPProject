@@ -3,12 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.mbsp.tests.TC_09_RegistrationFunction">
+      <class name="com.mbsp.tests.TC_21_ProfileOverlayPageForLoggedInAsSupplierUser">
         <methods>
-          <include name="testScript"/>
           <include name="load_test_data"/>
+          <include name="testScript"/>
         </methods>
-      </class> <!-- com.mbsp.tests.TC_09_RegistrationFunction -->
+      </class> <!-- com.mbsp.tests.TC_21_ProfileOverlayPageForLoggedInAsSupplierUser -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

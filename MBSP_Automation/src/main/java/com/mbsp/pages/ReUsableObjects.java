@@ -24,10 +24,10 @@ public class ReUsableObjects {
 		return "xpath:=//p[text()='"+text+"']";
 	}
 	public static String personIcon() {
-		return "xpath:=//button[@type='button']//*[name()='svg'][@data-testid='PersonIcon']";
+		return "xpath:=(//button[@type='button']//*[name()='svg'][@class='MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-p2bco6'])[1]";
 	}
-	public static String avatarIconFields(String text) {
-		return "xpath:=//span[text()='"+text+"']";
+	public static String subsidiaryLinks(String subsidiary_Name) {
+		return "xpath:=//img[@alt='"+subsidiary_Name+"']";
 	}
 	public static String normalizeText(String text) {
 		return "xpath:=//*[normalize-space(text())='"+text+"']";
@@ -35,14 +35,22 @@ public class ReUsableObjects {
 	public static String objectByText(String text) {
 		return "xpath:=//*[text()='"+text+"']";
 	}
-	public static String objectByvalue(String value) {
-		return "css:=[value='"+value+"']";
+	public static String ClickField(String text) {
+		return "xpath:=//em[text()='"+text+"']";
 	}
-	public static String objectByFieldName(String text) {
-		return "xpath://input[@placeholder='"+text+"']";				 
+	public static String activeAlert3Dot() {
+		return "xpath:=//div[@class='MuiBox-root css-18jnd76']//div[@class='MuiBox-root css-0']//*[name()='svg']";
 	}
-	public static String SelectValuefromdropdown(String text) {
-		return "xpath://ul/li[text()='"+text+"']";				 
+	public static String alertdrpEdit(String text) {
+		return "xpath:=//span[contains (text(),'"+text+"')]";
 	}
-	
+	public static String avatarIconFields(String text) {
+		return "xpath:=//span[text()='"+text+"']";
+	}
+	public static String burgerMenuOptions(String menu_option) {
+		return "xpath:=//*[@class='menu-header MuiBox-root css-0']//*[text()='"+menu_option+"']";
+	}
+	public static String chatbotButtons(String options) {
+		return "xpath:=//div[contains(text(),'"+options+"')]";
+	}
 }

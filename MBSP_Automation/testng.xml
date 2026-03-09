@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+  <test thread-count="5" parallel="classes" name="Test">
+    <classes>
+      <class name="com.mbsp.tests.TC_01_HeaderAreaForGuestUsers"/>  
+      <class name="com.mbsp.tests.TC_02_HeaderAreaForLoggedInUsers"/>
+      <class name="com.mbsp.tests.TC_03_FooterAreaForGuestUsers"/>
+      <class name="com.mbsp.tests.TC_04_FooterAreaForLoggedInUsers"/>
+      <class name="com.mbsp.tests.TC_05_LanguageSwitchForGuestUsers"/>
+      <class name="com.mbsp.tests.TC_16_GuestAccess"/>
+      <class name="com.mbsp.tests.TC_39_Validate_Global_Alerts"/>
+      <class name="com.mbsp.tests.TC_26_PortalAccessAsSupplier"/>
+      <class name="com.mbsp.tests.TC_25_PortalAccessAsAnInternalEmployee"/>
+      <class name="com.mbsp.tests.TC_14_InputValidationsAndRelatedErrorMessages"/>
+      <class name="com.mbsp.tests.TC_09_RegistrationFunction"/>
+      <class name="com.mbsp.tests.TC_41_Validate_App_Info_Alerts"/>
+      <class name="com.mbsp.tests.TC_19_ValidateSignOutFunctionality"/>
+      <class name="com.mbsp.tests.TC_38_ApplyAsportalManager"/>
+      <class name="com.mbsp.tests.TC_28_MarkAndUnmarkAsFavouriteApp"/>
+      <class name="com.mbsp.tests.TC_20_ProfileOverlayPageForLoggedInAsInternal"/>
+      <class name="com.mbsp.tests.TC_35_DisplayTermsAndConditions"/>
+      <class name="com.mbsp.tests.TC_27_PortalAccessToprotectedAreaFromUnauthorisedCommunity"/>
+      <class name="com.mbsp.tests.TC_33_EditProfileAsInternalEmployee"/>
+      <class name="com.mbsp.tests.TC_21_ProfileOverlayPageForLoggedInAsSupplierUser"/>
+      <class name="com.mbsp.tests.TC_24_ValidateProviderInHeaderAndFooterAsGuestUser"/>
+      <class name="com.mbsp.tests.TC_15_DisplayOfTheApplicationList"/>
+      <class name="com.mbsp.tests.TC_23_MyPortalManagers"/>
+      <class name="com.mbsp.tests.TC_30_ManageApps"/>
+      <class name="com.mbsp.tests.TC_08_SiteNotFounForLoggedInUsers"/>
+      <class name="com.mbsp.tests.TC_06_LanguageSwitchForLoggedInUsers"/>
+      <class name="com.mbsp.tests.TC_43_JobTitlesWhileRegistrationAndEditProfile"/>
+      <class name="com.mbsp.tests.TC_07_SiteNotFound"/>
+      <class name="com.mbsp.tests.TC_40_ManageAppsList"/>
+      <class name="com.mbsp.tests.TC_22_ProfileOverlayPageForLoggedInAsSupplierWithPortelmanager"/>
+      <class name="com.mbsp.tests.TC_10_GridItemsOnPagesAndSubPages"/>
+      <class name="com.mbsp.tests.TC_18_MoreDetailsPage"/>
+      <class name="com.mbsp.tests.TC_32_LinktoportalManagerTool"/>
+      <class name="com.mbsp.tests.TC_34_EditProfileAsSupplier"/>
+      <class name="com.mbsp.tests.TC_11_GridItemsOnPagesAndSubPagesForLoggedInUsers"/>
+      <class name="com.mbsp.tests.TC_12_RequestNewApp"/>
+      <class name="com.mbsp.tests.TC_13_LaunchApp"/>
+      <class name="com.mbsp.tests.TC_42_ChangePassword_Supplier"/>
+      <class name="com.mbsp.tests.TC_37_BookmarksPageUnderSearch"/>
+      <class name="com.mbsp.tests.TC_29_SupportPageForLoggedInUsers"/>
+      <class name="com.mbsp.tests.TC_17_FilterAndSearchFunctionalityOnDisplayOfTheApplicationList"/>
+      <class name="com.mbsp.tests.TC_36_SearchUI"/>
+      <class name="com.mbsp.tests.TC_31_Manage_Alerts"/>
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->  

@@ -227,7 +227,22 @@ public class WebController {
 			return false;
 		}
 	}
+	public static boolean switchToNewWindow(String parentHandle, int timeInSeconds) {
+	    try {
+	        WebDriverWait wait = new WebDriverWait(_controller, timeInSeconds);
+	        wait.until(driver -> driver.getWindowHandles().size() > 1);
 
+	        for (String handle : _controller.getWindowHandles()) {
+	            if (!handle.equals(parentHandle)) {
+	                _controller.switchTo().window(handle);
+	                return true;
+	            }
+	        }
+	        return false;
+	    } catch (Exception e) {
+	        return false;
+	    }
+	}
 	/**
 	 * @author HARISA
 	 * @param object_locator
@@ -324,7 +339,9 @@ public class WebController {
 
 	public static String getDynamicByLocatorByText(String locatorValue) {
 		try {
-			locatorValue = "//*[text()='" + locatorValue + "']";
+			//locatorValue = "//*[text()='" + locatorValue + "']";
+			locatorValue = "//a[@href='" + locatorValue + "']";
+					
 			String locator = "xpath" + ":=" + locatorValue;
 			return locator;
 		} catch (Exception e) {
@@ -787,13 +804,23 @@ public class WebController {
 				return false;
 			}
 		}
+	
 
 	
 	public static void shadowRoot() {
 		_js = (JavascriptExecutor)_controller;
-		WebController.wait(3);
+		WebController.wait(2);
 		WebElement ele = 
-				(WebElement)_js.executeScript("return document.querySelector(\"#usercentrics-root\").shadowRoot.querySelector('button[data-testid=\"uc-accept-all-button\"]')\n"
+				(WebElement)_js.executeScript("return document.querySelector(\"#usercentrics-cmp-ui\").shadowRoot.querySelector('button[aria-label=\"Accept All\"]')\n"
+						+ "");
+		
+		ele.click();	
+	}
+	public static void shadowRootForCookies() {
+		_js = (JavascriptExecutor)_controller;
+		WebController.wait(2);
+		WebElement ele = 
+				(WebElement)_js.executeScript("return document.querySelector(\"#usercentrics-cmp-ui\").shadowRoot.querySelector('div[aria-label=\"Close Layer\"]')\n"
 						+ "");
 		
 		ele.click();	
@@ -866,6 +893,16 @@ public class WebController {
     	}else {Report.reportEvent(locator.split("'")[1].trim() + "should be Enabled", locator.split("'")[1].trim() + "is not Enabled", "fail", true);};
      }catch(Exception e) {e.printStackTrace();}
    }
+	public static boolean isElementPresent(String locator) {
+		// TODO Auto-generated method stub
+		 try {
+		        WebElement element = getWebElement(locator);
+		        return element != null && element.isDisplayed();
+		    } catch (Exception e) {
+		        System.out.println("Unexpected exception in isElementPresent: " + e.getMessage());
+		        return false;
+		    }
+	}
 		
 		
 }

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <test thread-count="5" parallel="classes" name="Test(failed)">
+    <classes>
+      <class name="com.mbsp.tests.TC_05_LanguageSwitchForGuestUsers">
+        <methods>
+          <include name="load_test_data"/>
+          <include name="languageScript"/>
+        </methods>
+      </class> <!-- com.mbsp.tests.TC_05_LanguageSwitchForGuestUsers -->
+      <class name="com.mbsp.tests.TC_03_FooterAreaForGuestUsers">
+        <methods>
+          <include name="footerScript"/>
+          <include name="load_test_data"/>
+        </methods>
+      </class> <!-- com.mbsp.tests.TC_03_FooterAreaForGuestUsers -->
+      <class name="com.mbsp.tests.TC_02_HeaderAreaForLoggedInUsers">
+        <methods>
+          <include name="testScript"/>
+          <include name="load_test_data"/>
+        </methods>
+      </class> <!-- com.mbsp.tests.TC_02_HeaderAreaForLoggedInUsers -->
+      <class name="com.mbsp.tests.TC_01_HeaderAreaForGuestUsers">
+        <methods>
+          <include name="load_test_data"/>
+          <include name="testScript"/>
+        </methods>
+      </class> <!-- com.mbsp.tests.TC_01_HeaderAreaForGuestUsers -->
+      <class name="com.mbsp.tests.TC_04_FooterAreaForLoggedInUsers">
+        <methods>
+          <include name="load_test_data"/>
+          <include name="footerScript"/>
+        </methods>
+      </class> <!-- com.mbsp.tests.TC_04_FooterAreaForLoggedInUsers -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
